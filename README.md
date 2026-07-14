@@ -59,8 +59,7 @@ Netflix-Data-Analysis
 │
 ├── main.py
 ├── requirements.txt
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ---
@@ -151,7 +150,7 @@ Running the project generates:
 
 ---
 
-# 👨Author
+# Author
 
 Lakshya Uniyal
 
