@@ -1,6 +1,6 @@
 # Netflix Data Analysis
 
-## 📖 About the Project
+## About the Project
 
 This project explores the **Netflix Movies and TV Shows** dataset using Python. The goal was to practice **Exploratory Data Analysis (EDA)** by cleaning the dataset, analyzing content trends, and creating meaningful visualizations that provide business insights.
 
