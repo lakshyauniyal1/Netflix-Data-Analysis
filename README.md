@@ -1,4 +1,4 @@
-# 🎬 Netflix Data Analysis
+# Netflix Data Analysis
 
 ## 📖 About the Project
 
@@ -8,7 +8,7 @@ The project covers data preprocessing, visualization, and summary reports using 
 
 ---
 
-## 🚀 Features
+## Features
 
 - Cleaned missing values and removed duplicate records
 - Performed Exploratory Data Analysis (EDA)
@@ -23,7 +23,7 @@ The project covers data preprocessing, visualization, and summary reports using 
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -34,7 +34,7 @@ The project covers data preprocessing, visualization, and summary reports using 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Netflix-Data-Analysis
@@ -65,7 +65,7 @@ Netflix-Data-Analysis
 
 ---
 
-# 📊 Project Screenshots
+# Project Screenshots
 
 ## Movies vs TV Shows
 
@@ -109,7 +109,7 @@ Netflix-Data-Analysis
 
 ---
 
-# 📈 Key Insights
+# Key Insights
 
 - Movies are available in significantly higher numbers than TV Shows.
 - The United States contributes the largest amount of Netflix content.
@@ -119,7 +119,7 @@ Netflix-Data-Analysis
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 Clone the repository
 
@@ -141,7 +141,7 @@ python main.py
 
 ---
 
-# 📁 Generated Files
+# Generated Files
 
 Running the project generates:
 
@@ -151,7 +151,7 @@ Running the project generates:
 
 ---
 
-# 👨‍💻 Author
+# 👨Author
 
 Lakshya Uniyal
 
